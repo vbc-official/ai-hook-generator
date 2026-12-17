@@ -51,22 +51,11 @@ Copy `skills/ai-hook-generator/` into `~/.gemini/config/skills/`, `~/.claude/ski
 
 1. **Structured AI Execution:** Loads the full operating manual in `skills/ai-hook-generator/SKILL.md` and bilingual templates in `skills/ai-hook-generator/references/templates.md`.
 2. **Input Schema Validation:** Validates required context fields (`goal`, `context`, `audience`, `outputFormat`) before execution.
-3. **5-Language CLI Tooling (`scripts/`):** Ships ready-to-run utilities in **Python, TypeScript, JavaScript, Shell, and PowerShell**.
 
 ### Sample Prompts / Câu lệnh mẫu
 - *"English:"*
 - *"Scripting the first 3 seconds of TikTok, Instagram Reels, YouTube Shorts, or paid video ads"*
 - *"Generating A/B hook variations to lower thumb-stop ratio drop-off and boost 3-second retention"*
-
-## Multi-Language CLI Runners (`scripts/`)
-
-| Language | File | Sample Commands |
-| :--- | :--- | :--- |
-| **Python** | `scripts/run_skill.py` | `python scripts/run_skill.py --template input.json` / `--validate input.json` |
-| **TypeScript** | `scripts/skill_runner.ts` | `node scripts/skill_runner.ts --validate input.json` |
-| **JavaScript** | `scripts/validate_skill.js` | `node scripts/validate_skill.js --template input.json` |
-| **Shell (Bash)** | `scripts/quickstart.sh` | `bash scripts/quickstart.sh --info` |
-| **PowerShell** | `scripts/Invoke-Skill.ps1` | `pwsh -File scripts/Invoke-Skill.ps1 -Mode Info` |
 
 ---
 
