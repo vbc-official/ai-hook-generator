@@ -1,7 +1,7 @@
 ---
 name: ai-hook-generator
 description: >-
-  Use when applying AI Hook Generator: Craft scroll-stopping 3-second video hooks, headlines, and opening lines. Viết câu mở đầu giữ chân người xem 3 giây đầu cho video và bài quảng cáo.
+  Use when you need to craft scroll-stopping 3-second video hooks, headlines, and opening lines | Kích hoạt khi cần viết câu mở đầu giữ chân người xem 3 giây đầu cho video và bài quảng cáo.
 ---
 
 # AI Hook Generator
